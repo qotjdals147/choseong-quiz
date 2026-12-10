@@ -127,9 +127,11 @@ h1{
 .score{font-size:13px; font-weight:800; color:var(--sub); font-variant-numeric:tabular-nums}
 
 .jamo-box{text-align:center; padding:18px 6px 10px; min-height:150px; display:flex; flex-direction:column; justify-content:center; gap:6px}
+/* 초성은 장식 폰트 대신 본문 폰트로 그린다. Black Han Sans에서는 ㅌ·ㅇ이
+   각각 E·O처럼 보여 초성을 라틴 문자로 읽게 된다. */
 .jamo{
-  margin:0; font-family:"Black Han Sans","Gothic A1",sans-serif; font-weight:400;
-  font-size:clamp(2.6rem,15vw,4.4rem); line-height:1.1; letter-spacing:.04em; word-break:normal;
+  margin:0; font-family:"Gothic A1","Apple SD Gothic Neo","Malgun Gothic",sans-serif; font-weight:800;
+  font-size:clamp(2.6rem,15vw,4.2rem); line-height:1.15; letter-spacing:.1em; word-break:normal;
 }
 .jamo.long{font-size:clamp(1.5rem,7.4vw,2.6rem); letter-spacing:.06em; line-height:1.35}
 .jamo-meta{margin:0; font-size:13px; font-weight:700; color:var(--sub)}
