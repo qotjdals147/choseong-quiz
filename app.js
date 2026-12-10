@@ -133,7 +133,7 @@
       b.setAttribute('aria-pressed', t.id === state.theme ? 'true' : 'false');
       var e = document.createElement('span'); e.className = 'emoji'; e.textContent = t.emoji;
       var l = document.createElement('span'); l.className = 't-label'; l.textContent = t.label;
-      var d = document.createElement('span'); d.className = 't-desc'; d.textContent = t.questions.length + '문제';
+      var d = document.createElement('span'); d.className = 't-desc'; d.textContent = t.desc;
       b.appendChild(e); b.appendChild(l); b.appendChild(d);
       themesBox.appendChild(b);
     });
@@ -225,6 +225,8 @@
     hintMeaning.disabled = false;
     hintFirst.setAttribute('aria-pressed', 'false');
     hintFirst.disabled = false;
+    $('okBtn').disabled = false;
+    $('passBtn').disabled = false;
 
     qCount.textContent = (round.i + 1) + ' / ' + round.items.length;
     jamoEl.textContent = q.c;
@@ -320,6 +322,8 @@
     answerInput.disabled = true;
     hintMeaning.disabled = true;
     hintFirst.disabled = true;
+    $('okBtn').disabled = true;
+    $('passBtn').disabled = true;
 
     feedback.hidden = false;
     feedback.classList.remove('good', 'bad');

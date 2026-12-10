@@ -148,6 +148,7 @@ h1{
 }
 
 .answer-row{display:flex; gap:8px}
+.answer-row[hidden],.group-answers[hidden]{display:none!important}
 .answer-input{
   flex:1 1 auto; min-width:0; font:inherit; font-size:17px; font-weight:700;
   border:1.5px solid var(--line); background:var(--bg); color:var(--ink);
@@ -159,6 +160,7 @@ h1{
   font:inherit; font-size:15px; font-weight:800; padding:0 20px; border-radius:14px; cursor:pointer; min-height:52px;
 }
 .group-answers{display:grid; grid-template-columns:1fr 1.25fr; gap:10px}
+.ans[disabled]{opacity:.45; cursor:default}
 .ans{
   appearance:none; border:0; border-radius:18px; min-height:84px; cursor:pointer;
   display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px;
