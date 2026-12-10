@@ -1,11 +1,11 @@
 # 무한 콤보 초성 퀴즈 (choseong-quiz)
 
-앱팩(AppPack) 스낵 시리즈 — 초성만 보고 정답을 맞히는 퀴즈 웹앱입니다.
+앱팩(AppFac) 스낵 시리즈 — 초성만 보고 정답을 맞히는 퀴즈 웹앱입니다.
 음식·브랜드·속담·영화·드라마·직장용어·일상 상식 여섯 주제에 문제 216개.
 
 - 배포: https://snack-choseong-quiz.pages.dev (Cloudflare Pages, 앱팩 공용 계정)
 - 저장소: `qotjdals147/choseong-quiz` (public)
-- 포탈: https://apppack.pages.dev
+- 포탈: https://appfac.pages.dev
 - 비고: `choseong-quiz.pages.dev`는 다른 사람의 사이트가 이미 쓰고 있어 배포 프로젝트 이름을
   `snack-choseong-quiz`로 정했습니다(저장소는 `choseong-quiz`).
 
