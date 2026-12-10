@@ -169,6 +169,7 @@
     applyAccent();
     renderThemes(); paintModes(); paintTimes(); renderRecord();
     setup.hidden = false; play.hidden = true; result.hidden = true;
+    document.body.classList.remove('is-playing');
   }
 
   /* ── 라운드 ───────────────────────────── */
@@ -200,6 +201,7 @@
     save();
 
     setup.hidden = true; result.hidden = true; play.hidden = false;
+    document.body.classList.add('is-playing');
     playTheme.textContent = theme().label;
     answerForm.hidden = state.mode !== 'solo';
     groupAnswers.hidden = state.mode !== 'group';
@@ -352,6 +354,20 @@
 
   /* ── 결과 ─────────────────────────────── */
   var lastResult = null;
+
+  var helpModal = $('helpModal');
+  if (helpModal) {
+    var helpOpen = $('helpBtn'), helpClose = $('helpClose');
+    if (helpOpen) helpOpen.addEventListener('click', function () {
+      if (helpModal.showModal) helpModal.showModal(); else helpModal.setAttribute('open', '');
+    });
+    if (helpClose) helpClose.addEventListener('click', function () {
+      if (helpModal.close) helpModal.close(); else helpModal.removeAttribute('open');
+    });
+    helpModal.addEventListener('click', function (e) {
+      if (e.target === helpModal && helpModal.close) helpModal.close();
+    });
+  }
 
   function finishRound() {
     if (!round) { renderSetup(); return; }
