@@ -360,8 +360,10 @@
 
     var now = new Date();
     var date = now.getFullYear() + '.' + (now.getMonth() + 1) + '.' + now.getDate();
-    var total = round.items.length;
-    var accuracy = Math.round((round.correct / Math.max(1, round.results.length)) * 100);
+    /* 라운드를 끝까지 하지 않고 그만두면 푼 문제 수를 기준으로 집계한다. */
+    var answered = round.results.length;
+    var total = answered || round.items.length;
+    var accuracy = Math.round((round.correct / Math.max(1, total)) * 100);
 
     lastResult = {
       theme: round.theme,
